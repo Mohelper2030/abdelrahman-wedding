@@ -117,6 +117,7 @@ footer{padding-top:6px}footer .names{font-size:2.1rem}
 <div class="gold" style="padding:2px 0">د/ سارة</div>
 </div>
 <div class="row"><span>الأربعاء</span><div><b class="gold">٢٣</b><span>ديسمبر</span></div><span>٢٠٢٦</span></div>
+<div class="sm">الساعة ٣ العصر</div>
 <div class="sm">كافيه الطياره · طريق منيا القمح - بنها</div>
 </section>
 
@@ -189,7 +190,7 @@ document.getElementById('open').addEventListener('click',function(){
 document.getElementById('gate').classList.add('go');document.body.classList.remove('lock');document.documentElement.classList.add('open');document.body.classList.add('open');
 startAudio();setTimeout(addShoot,1200);setTimeout(addShoot,3200);setInterval(function(){if(Math.random()<.5)addShoot()},9000);window.scrollTo(0,0);});
 /* countdown */
-var T=Date.UTC(2026,11,22,22,0,0),$=function(i){return document.getElementById(i)};
+var T=Date.parse('2026-12-23T15:00:00+02:00'),$=function(i){return document.getElementById(i)};
 function p(n){return n<10?'0'+n:''+n}
 function tick(){var d=T-Date.now();if(d>0){var s=Math.floor(d/1000);$('d').textContent=p(Math.floor(s/86400));$('h').textContent=p(Math.floor(s%86400/3600));$('m').textContent=p(Math.floor(s%3600/60));$('s').textContent=p(s%60);}
 else{$('cd').style.display='none';$('cn').style.cssText='font-family:"El Messiri",sans-serif;font-size:1.5rem;color:#7c6a3a';$('cn').textContent=(-d<216e5)?'حان الموعد، يلا على الفرح':'ألف مبروك';}}
@@ -197,7 +198,7 @@ tick();setInterval(tick,1000);
 /* calendar */
 var loc='كافيه الطياره، طريق منيا القمح - بنها',map='https://www.google.com/maps/search/?api=1&query=%D9%86%D8%A7%D8%AF%D9%89+%D8%A7%D9%84%D8%B7%D9%8A%D8%A7%D8%B1%D9%87&query_place_id=ChIJW9SmQwDh9xQRl7cVeFDHudU';
 function cal(t,dt,l,det){return 'https://calendar.google.com/calendar/render?action=TEMPLATE&text='+encodeURIComponent(t)+'&dates='+dt+'&location='+encodeURIComponent(l)+'&details='+encodeURIComponent(det);}
-$('cal1').href=cal('كتب كتاب عبد الرحمن وسارة','20261223/20261224',loc,'الوصول للمكان: '+map);
+$('cal1').href=cal('كتب كتاب عبد الرحمن وسارة','20261223T150000/20261223T170000&ctz=Africa/Cairo',loc,'الوصول للمكان: '+map);
 
 })();
 </script></body></html>
